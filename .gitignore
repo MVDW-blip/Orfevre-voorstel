@@ -1,0 +1,17 @@
+# Mac
+.DS_Store
+
+# Bronbestanden die de site niet gebruikt
+beeldmateriaal/Logomap_Orfevre_01:24/
+beeldmateriaal/dynamisch/
+beeldmateriaal/statisch/
+
+# Fonts: alleen de 7 stijlen die de site laadt
+fonts/*
+!fonts/ITCAvantGardeStd-XLt.otf
+!fonts/ITCAvantGardeStd-Bk.otf
+!fonts/ITCAvantGardeStd-Md.otf
+!fonts/ITCAvantGardeStd-Demi.otf
+!fonts/ITCAvantGardeStd-MdCn.otf
+!fonts/ITCAvantGardeStd-DemiCn.otf
+!fonts/PPEditorialNew-ThinItalic.otf

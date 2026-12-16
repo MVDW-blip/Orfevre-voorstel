@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">  <!-- voorstel: niet in zoekmachines -->
+  <title>Cadeaukaart — Orfèvre Edelsmederij</title>
+  <meta name="description" content="Geef een digitale cadeaukaart van Orfèvre. Direct na betaling in de mail.">
+  <link rel="icon" href="beeldmateriaal/logo/icoon-zwart.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Naar de inhoud</a>
+  <a class="corner-logo" href="index.html" aria-label="Orfèvre — naar de collectie"><img src="beeldmateriaal/logo/liggend-zwart.png" alt="Orfèvre" width="320" height="121"></a>
+
+  <header class="site-nav">
+    <nav class="grid nav-grid" aria-label="Hoofdmenu">
+      <a class="cell" href="index.html">Collectie</a>
+      <a class="cell" href="speciale-opdrachten.html"><span class="label-long">Speciale opdrachten</span><span class="label-short">Opdrachten</span></a>
+      <a class="cell" href="over.html">Over</a>
+    </nav>
+  </header>
+
+  <main class="page" id="main">
+    <header class="page-head">
+      <h1 class="page-title">Cadeaukaart</h1>
+      <p class="lede">Geef een sieraad naar keuze. De cadeaukaart is digitaal en staat direct na betaling in de mail — bij jou, of meteen bij de ontvanger.</p>
+    </header>
+
+    <div class="layout">
+    <div class="body">
+    <div class="gift">
+      <div class="gift-stage" style="background-image:url('beeldmateriaal/placeholder/colliers/zilver-collier-met-groene-amethist.jpg')">
+        <div class="giftcard" aria-label="Voorbeeld van de cadeaukaart">
+          <img class="giftcard-logo" src="beeldmateriaal/logo/ingekaderd-zwart.png" alt="Orfèvre">
+          <div class="giftcard-body">
+            <span class="meta">Cadeaukaart</span>
+            <span class="giftcard-amount" data-out="amount">€ 50,-</span>
+            <dl class="giftcard-lines">
+              <dt class="meta muted">Voor</dt><dd data-out="to">—</dd>
+              <dt class="meta muted">Van</dt><dd data-out="from">—</dd>
+            </dl>
+            <p class="giftcard-msg" data-out="msg"></p>
+            <span class="meta giftcard-code">ORF · 2026 · ••••</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gift-side">
+        <form class="grid gift-form" id="gift-form" novalidate aria-label="Cadeaukaart samenstellen">
+          <label class="cell amt"><input type="radio" name="amount" value="25">€ 25</label>
+          <label class="cell amt"><input type="radio" name="amount" value="50" checked>€ 50</label>
+          <label class="cell amt"><input type="radio" name="amount" value="75">€ 75</label>
+          <label class="cell amt"><input type="radio" name="amount" value="100">€ 100</label>
+          <label class="cell amt"><input type="radio" name="amount" value="150">€ 150</label>
+          <label class="cell amt amt--custom"><input type="radio" name="amount" value="custom" id="amt-custom"><span>€</span><input type="number" id="amt-custom-value" min="10" max="500" step="1" inputmode="numeric" placeholder="Anders" aria-label="Ander bedrag in euro"></label>
+
+          <label class="cell send half"><input class="sr" type="radio" name="send" value="self" checked>Naar mij</label>
+          <label class="cell send half"><input class="sr" type="radio" name="send" value="direct">Direct naar ontvanger</label>
+
+          <label class="cell cell--stack field half"><span class="meta muted">Voor</span><input name="to" autocomplete="off" maxlength="40" placeholder="Naam ontvanger"></label>
+          <label class="cell cell--stack field half"><span class="meta muted">Van</span><input name="from" autocomplete="name" maxlength="40" placeholder="Jouw naam"></label>
+          <label class="cell cell--stack field"><span class="meta muted">Jouw e-mail</span><input name="email" type="email" autocomplete="email" required placeholder="naam@voorbeeld.nl"></label>
+          <label class="cell cell--stack field is-hidden" data-direct><span class="meta muted">E-mail ontvanger</span><input name="recipientEmail" type="email" autocomplete="off" placeholder="ontvanger@voorbeeld.nl"></label>
+          <label class="cell cell--stack field"><span style="display:flex;width:100%"><span class="meta muted">Bericht</span><span class="meta muted field-count" data-out="count">0/140</span></span><textarea name="message" maxlength="140" rows="3" placeholder="Optioneel"></textarea></label>
+
+          <button class="cell cell--ink gift-submit" type="submit"><span>Afrekenen</span><span data-out="pay"></span></button>
+        </form>
+
+        <div class="grid gift-done is-hidden" id="gift-done">
+          <div class="cell cell--stack cell--static" tabindex="-1" style="padding:28px 24px 30px;gap:14px">
+            <span class="meta muted">Bedankt</span>
+            <p class="done-title">Onderweg.</p>
+            <p>De cadeaukaart van <b data-out="done-amount"></b> staat direct na betaling in de mail van <b data-out="done-mail"></b>.</p>
+            <p class="meta muted">Concept · er wordt niets afgerekend of verstuurd</p>
+          </div>
+          <button class="cell" id="gift-again" type="button">Nog een kaart</button>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-cols">
+      <a class="footer-mark" href="index.html" aria-label="Orfèvre — naar de collectie"><img src="beeldmateriaal/logo/ingekaderd-zwart.png" alt="" width="486" height="640" loading="lazy"></a>
+      <div class="f1"><span class="meta muted">Bezoek</span><address>Herenstraat 95<br>2271 CC Voorburg</address></div>
+      <div class="f2"><span class="meta muted">Open</span><p>Woensdag t/m zaterdag<br>10.00 – 17.00</p></div>
+      <div class="f3"><span class="meta muted">Contact</span><p><a href="tel:+31703865571">070 386 55 71</a><br><a href="mailto:mandawillems@gmail.com">mandawillems@gmail.com</a></p></div>
+      <div class="f4"><span class="meta muted">Verder</span><p><a href="cadeaukaart.html" aria-current="page">Cadeaukaart</a><br><a href="https://www.instagram.com/orfevre_voorburg/" target="_blank" rel="noopener">Instagram ↗</a></p></div>
+    </div>
+    <p class="colophon meta"><span>© 2026 Orfèvre Edelsmederij</span><span>Sinds 1992</span></p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
